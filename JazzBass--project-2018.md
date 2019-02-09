@@ -1,4 +1,8 @@
-I noticed at the end of last year that a civic college is organizing an electric guitar course. I told it to one of my friends and he was also excited about it. Signing in and then waiting for the course to be completed and finally waiting for it to start.
+I noticed at the end of last year that a civic college is organizing an electric guitar course.<br />
+I told it to one of my friends and he was also excited about it.<br />
+Signing in and then waiting for the course to be completed and finally waiting for it to start.<br /><br />
 And not all of this, I can't play any instrument, so the next one is learning to play!
 
-Here you find some photos.
+Here you find some [photos](https://github.com/Avaruushirvi/Public-DIY/tree/master/JazzBass%20-project%202018/Pictures/Open%20college%20course) of course.<br />
+Neck and fretboard [photos](https://github.com/Avaruushirvi/Public-DIY/tree/master/JazzBass%20-project%202018/Pictures/Neck%20and%20fretboard).<br />
+I tried Shou Sugi Ban technique to body, and here some [photos](https://github.com/Avaruushirvi/Public-DIY/tree/master/JazzBass%20-project%202018/Pictures/Shou%20Sugi%20Ban%20body).
