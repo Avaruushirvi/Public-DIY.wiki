@@ -1,2 +1,2 @@
 Welcome to my DIY page...
-Atm I have only one public project, and you can find it here.
+Atm I have only one public project, and you can find it [here](https://github.com/Avaruushirvi/Public-DIY/wiki/JazzBass--project-2018).
