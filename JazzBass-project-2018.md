@@ -5,5 +5,5 @@ And not all of this, I can't play any instrument, so the next one is learning to
 
 Here you find some [photos](https://github.com/Avaruushirvi/Public-DIY/tree/master/JazzBass%20-project%202018/Pictures/Open%20college%20course) of course.<br />
 Neck and fretboard [photos](https://github.com/Avaruushirvi/Public-DIY/tree/master/JazzBass%20-project%202018/Pictures/Neck%20and%20fretboard).<br />
-I tried Shou Sugi Ban technique to body, and here some [photos](https://github.com/Avaruushirvi/Public-DIY/tree/master/JazzBass%20-project%202018/Pictures/Shou%20Sugi%20Ban%20body).<br /><br />
+I tried Shou Sugi Ban technique to body, and here some [photos](https://github.com/Avaruushirvi/Public-DIY/tree/master/JazzBass%20-project%202018/Pictures/Shou%20Sugi%20Ban%20body) before and after.<br /><br />
 And more to come later.
