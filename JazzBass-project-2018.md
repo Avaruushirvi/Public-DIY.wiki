@@ -6,7 +6,11 @@ And not all of this, I can't play any instrument, so the next one is learning to
 Here you find some [photos](https://github.com/Avaruushirvi/Public-DIY/tree/master/JazzBass%20-project%202018/Pictures/Open%20college%20course) of course.<br />
 Neck and fretboard [photos](https://github.com/Avaruushirvi/Public-DIY/tree/master/JazzBass%20-project%202018/Pictures/Neck%20and%20fretboard).<br />
 I tried Shou Sugi Ban technique to body, and here some [photos](https://github.com/Avaruushirvi/Public-DIY/tree/master/JazzBass%20-project%202018/Pictures/Shou%20Sugi%20Ban%20body) before and after.<br />
-Today was time to put frets in place and also i did have time to make holes for tuning machines.<br />
-Next one is after two weeks from now, because next week is skiing holiday. Well.... more time to make own stuff to that guitar.
+Today was time to put frets in place and also i did have time to make holes for tuning knobs.<br />
+Next one is after two weeks from now, because next week is skiing holiday. Well.... more time to make own stuff to that guitar.<br />
+<span style="height: 50%; width: 50%;">
+![Frets](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Neck%20and%20fretboard/CameraZOOM-20190211202112136.jpg)<br />
+![Tuners](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Neck%20and%20fretboard/CameraZOOM-20190211202042039.jpg)
+</span>
 <br /><br />
 And more to come later.
