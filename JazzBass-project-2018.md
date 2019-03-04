@@ -23,20 +23,18 @@ Also some blingbling added!<br />
 ![PHOTOS](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Neck%2C%20headstock%20and%20fretboard/photo_2019-02-17_15-28-38.jpg)<br />
 Assembly with out mounting accessories [video](https://github.com/Avaruushirvi/Public-DIY/tree/master/JazzBass%20-project%202018/Videos/WholeGuitar.mp4).
 <br /><br />
-<table>
 <tr><td>Without finishing</td><td>after first layer of satin lacquer</td></tr>
-<tr><td>
-![PHOTOS](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Neck%2C%20headstock%20and%20fretboard/CameraZOOM-20190301173803770.jpg)
-</td><td>
-![PHOTOS](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Neck%2C%20headstock%20and%20fretboard/CameraZOOM-20190301174508927.jpg)
-</td></tr>
-<tr><td>
-![PHOTOS](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Neck%2C%20headstock%20and%20fretboard/CameraZOOM-20190301173812186.jpg)
-</td><td>
-![PHOTOS](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Neck%2C%20headstock%20and%20fretboard/CameraZOOM-20190301174451380.jpg)
-</td></tr>
-<tr><td>Failure after last layer!</td><td>
-![PHOTOS](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Neck%2C%20headstock%20and%20fretboard/CameraZOOM-20190302190229064.jpg)
-</td></tr>
-</table>
+<br />
+![Without front](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Neck%2C%20headstock%20and%20fretboard/CameraZOOM-20190301173803770.jpg)
+<br />
+![With lacquer front](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Neck%2C%20headstock%20and%20fretboard/CameraZOOM-20190301174508927.jpg)
+<br />
+![Without back](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Neck%2C%20headstock%20and%20fretboard/CameraZOOM-20190301173812186.jpg)
+<br />
+![With lacquer back](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Neck%2C%20headstock%20and%20fretboard/CameraZOOM-20190301174451380.jpg)
+<br />
+Failure after last layer!<br />
+![FAILURE](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Body%20with%20and%20without%20Shou%20Sugi%20Ban/CameraZOOM-20190302190229064.jpg)
+<br />
+<br />
 And more to come later.
