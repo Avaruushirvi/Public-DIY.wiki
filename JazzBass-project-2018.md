@@ -18,22 +18,28 @@ Next one is after two weeks from now, because next week is skiing holiday. Well.
 ![Frets](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Neck%2C%20headstock%20and%20fretboard/CameraZOOM-20190211202112136.jpg)<br />
 ![Tuners](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Neck%2C%20headstock%20and%20fretboard/CameraZOOM-20190211202042039.jpg)
 </span><br />
-Frets are now closer to ready, still sharp.<br />![edges](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Neck%2C%20headstock%20and%20fretboard/photo_2019-02-17_15-28-46.jpg)<br />
-Also some blingbling added!<br />
-![PHOTOS](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Neck%2C%20headstock%20and%20fretboard/photo_2019-02-17_15-28-38.jpg)<br />
+Frets are now closer to ready, still sharp.<br />![edges](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Neck%2C%20headstock%20and%20fretboard/photo_2019-02-17_15-28-46.jpg)
+<br /><br />
 Assembly with out mounting accessories [video](https://github.com/Avaruushirvi/Public-DIY/tree/master/JazzBass%20-project%202018/Videos/WholeGuitar.mp4).
 <br /><br />
-<tr><td>Without finishing</td><td>after first layer of satin lacquer</td></tr>
+Front side of body without lacque.
 <br />
-![Without front](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Neck%2C%20headstock%20and%20fretboard/CameraZOOM-20190301173803770.jpg)
+![Front without lacquer](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Body%20with%20and%20without%20Shou%20Sugi%20Ban/CameraZOOM-20190301173803770.jpg)
 <br />
-![With lacquer front](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Neck%2C%20headstock%20and%20fretboard/CameraZOOM-20190301174508927.jpg)
+Front side of body with lacque before first sanding.
+![From front before first sanding after lacquer](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Body%20with%20and%20without%20Shou%20Sugi%20Ban/CameraZOOM-20190301174508927.jpg)
 <br />
-![Without back](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Neck%2C%20headstock%20and%20fretboard/CameraZOOM-20190301173812186.jpg)
+Back side of body without lacque.
 <br />
-![With lacquer back](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Neck%2C%20headstock%20and%20fretboard/CameraZOOM-20190301174451380.jpg)
+![Back without lacque](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Body%20with%20and%20without%20Shou%20Sugi%20Ban/CameraZOOM-20190301173812186.jpg)
 <br />
-Failure after last layer!<br />
+Front side of body with lacque before first sanding.
+<br />
+![Back side with lacque](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Body%20with%20and%20without%20Shou%20Sugi%20Ban/CameraZOOM-20190301174451380.jpg)
+<br />
+<br />
+Failure after last layer!
+<br />
 ![FAILURE](https://github.com/Avaruushirvi/Public-DIY/blob/master/JazzBass%20-project%202018/Pictures/Body%20with%20and%20without%20Shou%20Sugi%20Ban/CameraZOOM-20190302190229064.jpg)
 <br />
 <br />
