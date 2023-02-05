@@ -18,4 +18,5 @@ https://www.shelbyoutdoor.com/product_info.php?products_id=564
 Etuosan vetoketju / Front zipper:<br>
 https://www.shelbyoutdoor.com/product_info.php?cPath=402_31_51&products_id=68
 
-And photos:
+And photos:<br>
+[Photos](Public-DIY/2022-2023 DIY Shell jacket for winter)
