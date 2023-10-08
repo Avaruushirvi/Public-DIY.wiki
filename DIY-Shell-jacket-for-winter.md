@@ -6,7 +6,7 @@ https://www.shelbyoutdoor.com/product_info.php?products_id=7788&language=fi
 Selässä hartioissa oleva kangas / fabric on back shoulders (keltainen / yellow):<br>
 https://www.shelbyoutdoor.com/product_info.php?products_id=198
 
-Heijastinnauha / Reflective tape (50mm):<br>
+Heijastinnauha / reflective tape (50mm):<br>
 https://www.shelbyoutdoor.com/product_info.php?products_id=79
 
 Saumaus / seam (mietinnässä mitkä saumat olisi järkevä / thinking about which seams would make sense):<br>
