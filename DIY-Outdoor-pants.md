@@ -24,13 +24,13 @@ https://www.shelbyoutdoor.com/product_info.php?products_id=3365
 Etuosan vetoketju / zipper on the front (musta / black):
 https://www.shelbyoutdoor.com/product_info.php?products_id=4529
 
+D-lenkit vyötärölle / D-loops for the waist:
+https://www.shelbyoutdoor.com/product_info.php?products_id=2640
+
 Neopreeni pehmikkeet / neoprene pads (punainen / red):
 https://www.extremtextil.de/en/neoprene-jersey-both-sides-3mm-red-anthracite.html
 
 Reunojen teippaus / edge taping (musta/black):
 https://www.extremtextil.de/en/melco-tape-t-5000-seamtape-for-neoprene-25mm.html
-
-D-lenkit vyötärölle / D-loops for the waist:
-https://www.shelbyoutdoor.com/product_info.php?products_id=2640
 
 [Muutamia kuvia / some photos:](https://spacemoose.net/Cloud/index.php/s/ABMajCamjb5bGZ6)
