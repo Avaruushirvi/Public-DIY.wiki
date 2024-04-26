@@ -1,5 +1,5 @@
 Tällä kertaa esittelen nahkaiset viikinki- ja keskiaikaiset kääntökengät, jotka ovat minun käsialaani ja omista jaloista tehdyn kaavan mukaiset.<br>
-Omistin kaksi pitkää viikonloppua niiden valmistukseen, sillä olen tarkka työssäni. Lisäksi langan käsitin itse - se on puuvillalankaa, johon hieroin ohjaaja Mikon oman salaisen reseptin mukaista suutarinpikiseosta, no ei ole salainen, kertoi jopa ainesosat, mutta en muista kuin tervan aineista.<br>
+Omistin kaksi pitkää viikonloppua niiden valmistukseen, sillä olen tarkka työssäni. Lisäksi langan käsittelin itse - se on puuvillalankaa, johon hieroin ohjaaja Mikon oman salaisen reseptin mukaista suutarinpikiseosta, no ei se ole edes salainen, kertoi jopa ainesosat, mutta en muista kuin tervan aineista.<br>
 Kumpainenkin kenkä on rakkaudella tehty mestariteos, yhdistäen perinteisen taidon moderniin mukavuuteen ja kestävyyteen.<br>
 <br>
 This time, I present my leather Viking and medieval turn shoes, crafted by my own hands and based on a pattern made from my own feet. I dedicated two long weekends to their making, as I'm meticulous in my work.<br>
