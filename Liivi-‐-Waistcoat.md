@@ -1,8 +1,8 @@
-Tässä on juuri aloittamani liivi, jonka olen räätälöinyt omien mittojeni mukaan ja jonka erityispiirteenä on sen kaksivärisyys.<br>
-Tämä väriyhdistelmä jatkuu aina taskuihin ja reunakantteihin asti, luoden uniikin ilmeen.<br>
+Tässäpä vilkaisu tuoreeseen liiviprojektiini, joka on räätälöity omien mittojeni mukaan ja ihastuttaa ainutlaatuisella kaksivärisyydellään.<br>
+Tämä värien tanssi jatkuu yhtenäisenä niin taskuissa kuin reunanauhoissakin, luoden silmiinpistävän ja persoonallisen ilmeen.<br>
 <br>
-Here is the waistcoat I've just started, tailored to my measurements, featuring its unique two-tone design.<br>
-This color scheme extends seamlessly to the pockets and edge trims, creating a distinctive look.<br>
+Take a peek into my latest waistcoat endeavor, meticulously tailored to my measurements and captivating with its distinctive two-tone appeal.<br>
+This interplay of colors seamlessly extends to both pockets and edge trims, crafting a striking and individualistic look.<br>
 <br>
 Linkkiä kuviin ja videoihin / Link to photos and videos.
 [Snips-Snaps](https://www.spacemoose.net/Cloud/index.php/s/4tgpEp3jgW4fpdJ)
