@@ -4,3 +4,4 @@ Atm I have only few public projects, and you can find my Jazz bass [here](https:
 And [here](https://github.com/Avaruushirvi/Public-DIY/wiki/DIY-Shell-jacket-for-winter) is located my diy shell jacket for winter (to my size ofc).<br>
 [Here](https://github.com/Avaruushirvi/Public-DIY/wiki/DIY-Outdoor-pants) is located my diy pants for outdoor (to my size ofc).<br>
 My latest woodworking project can be seen [here](https://github.com/Avaruushirvi/Public-DIY/wiki/DIY-Outdoor-pants), there can be found few photos and videos behind link to my nextcloud folder.<br>
+And here is my latest sewing project, two color [waistcoat](https://github.com/Avaruushirvi/Public-DIY/wiki/Liivi-%E2%80%90-Waistcoat).
