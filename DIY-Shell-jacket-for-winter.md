@@ -1,6 +1,6 @@
 Hei siellä,<br>
 <br>
-Tervetuloa tutustumaan itse ompelemaani monikäyttöiseen takkiin, joka on valmistettu keltaisesta kolmikerroslaminaatista ja varustettu teipatuilla saumoilla.<br>
+Tervetuloa tutustumaan itse ompelemaani monikäyttöiseen takkiin, joka on valmistettu keltaisesta kolmikerroslaminaattikankaasta ja varustettu teipatuilla saumoilla.<br>
 Mitäpä pidät siitä?<br>
 <br>
 Hi there,<br>
