@@ -4,7 +4,7 @@ Esittelen leikkuulaudan, joka on tehty huolella paikallisessa kansalaisopistossa
 Toisella puolella näkyy koivun ja padauk-puun elegantti syykuviointi, kun taas toinen puoli korostaa visan ja padauk-puun luonnollinen kauneus & harmonia. Lisäksi punertavat padauk upotukset koristavat sivuja, parantaen visuaalista vetovoimaa, kun taasen jyrsityt nostourat kummassakin päässä varmistavat helpon käsittelyn.<br>
 Koe tämän käsityön ja estetiikan täydellinen yhdistelmä, todellinen osoitus käsityötaidoista, joita on opittu kansalaistaidon puutyökurssilla, ja asiantuntevan ohjastajan oppeja soveltaen.<br>
 <br>
-Älä unohda öljytä lautaa säännöllisesti elintarvikekäyttöön tarkoitetulla öljyllä tai muulla vastaavalla.<br>
+Älä unohda öljytä omaa kaunista puista leikkuulautaasi säännöllisesti elintarvikekäyttöön tarkoitetulla öljyllä tai muulla vastaavalla.<br>
 <br>
 Year 2024 february and time to start this kind different woodworking project. And here it is.....<br>
 <br>
