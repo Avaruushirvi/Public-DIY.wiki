@@ -5,4 +5,7 @@ Take a peek into my latest waistcoat endeavor, meticulously tailored to my measu
 This interplay of colors seamlessly extends to both pockets and edge trims, crafting a striking and individualistic look.<br>
 <br>
 Linkkiä kuviin ja videoihin / Link to photos and videos.
-[Snips-Snaps](https://www.spacemoose.net/Cloud/index.php/s/4tgpEp3jgW4fpdJ)
+[Snips-Snaps](https://www.spacemoose.net/Cloud/index.php/s/4tgpEp3jgW4fpdJ)<br>
+<br>
+Kuvista löytyy myös muutamia *hups* otoksia.<br>
+The pictures also contain a few *oops* shots.
