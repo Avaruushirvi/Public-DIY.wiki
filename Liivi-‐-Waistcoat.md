@@ -17,4 +17,3 @@ Kanttinauhat ja vastaava värimaailma kuin kankaassa / The edge trims are in cor
 Tampille tietenkin solki ja päädyin mustaan alumiiniseen / For the buckle, I opted for black aluminum, naturally<br>
 [3-palkkinen epäsymmetrinen soljen kehys / 3-bar-frame asymmetric buckle](https://www.extremtextil.de/en/3-bar-framebuckle-asymmetric-aluminium-austrialpin-25mm.html)<br>
 Ja tampin nauhaksi päädyin silmääni miellyttävään musta - valko - violettiin nauhaan / And as a tamp, I chose a black-white-purple ribbon that caught my eye<br>
-Nauha / Webbing<br>
