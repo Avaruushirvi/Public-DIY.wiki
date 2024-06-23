@@ -8,3 +8,5 @@ And here is my latest sewing project, two color [waistcoat](https://github.com/A
 <br>
 <be>
 And now something else, [leather shoes](https://github.com/Avaruushirvi/Public-DIY/wiki/K%C3%A4%C3%A4nt%C3%B6keng%C3%A4t-%E2%80%90-Turn-shoes)...
+
+Finally my [hallway cabinet] (https://github.com/Avaruushirvi/Public-DIY/wiki/Eteisen-monitoimikaappi-%E2%80%90-Multipurpose-cabinet-for-hallway) has made itself here.
