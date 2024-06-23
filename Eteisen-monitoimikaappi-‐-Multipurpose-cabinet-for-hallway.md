@@ -16,4 +16,4 @@ At the end link to photos.
 
 
 
-Kuvat / photos.
+[Kuvat / photos](https://www.spacemoose.net/Cloud/index.php/s/GrQkFBqoYdTs37w).
