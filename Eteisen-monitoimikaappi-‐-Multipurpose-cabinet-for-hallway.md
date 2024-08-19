@@ -1,8 +1,8 @@
 Tällä kertaa esittelen eteiseeni tekemäni lähes täysikorkeuksisen kaapin, joka on valmistettu männystä. Tämä kaappi ei ole pelkästään säilytysratkaisu, vaan se toimii myös jakkarana, jos haluaa laittaa vaikkapa kengät jalkaan istualtaan.
 
-Kaapin alaosassa on osio, jossa sijaitsee robotti-imurin latausasema ja roskasäiliö. Alaosassa on myös iven takana paikka, johon on sijoitettu huoneistooni tuleva internet-laitteisto. Kaapin yläosassa on ovella suljettu osio NAS:ille ja RuuviTAG routterille.
+Kaapin alaosassa on osio, jossa sijaitsee robotti-imurin yhdysrakenteinen latausasema-roskasäiliö. Alaosassa on myös oven takana osio, johon on sijoitettu huoneistooni tulevan laajakaistan laitteisto. Kaapin yläosassa on ovella suljettu osio NAS:ille ja RuuviTAG routterille.
 
-Pintakäsittely on tehty liekittämällä kosanilla, ja lopullinen pinnoitus on suoritettu satiinivenelakalla. Tämä käsittely tekee pinnasta likaa hylkivän ja estää poltetyn puun huomenna tahraamisen.
+Pintakäsittely on tehty liekittämällä kosanilla, ja lopullinen pinnoitus on suoritettu satiinivenelakalla. Tämä käsittely tekee pinnasta likaa hylkivän ja estää poltetun puun tahraamisen.
 Lopussa linkki kuviin.
 
 
