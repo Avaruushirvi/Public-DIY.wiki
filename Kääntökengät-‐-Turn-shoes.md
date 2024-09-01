@@ -6,5 +6,5 @@ This time, I present my leather Viking and medieval turn shoes, crafted by my ow
 Additionally, I treated the thread myself - it's cotton thread infused with a shoemaker's pitch mixture, following a secret recipe from director Mikko. Well, it's not really a secret recipe; he even told the ingredients, but I only remember tar.<br>
 Each shoe is a labor of love, blending traditional craftsmanship with modern comfort and durability.<br>
 <br>
-Kuvat/videot tulevat myöhemmin.<br>
-Photos/videos I add later.
+Kuvat/videot napsauta [tästä](https://www.spacemoose.net/Cloud/index.php/s/nA5KedEQZBJx7mB).<br>
+Photos/videos click [here](https://www.spacemoose.net/Cloud/index.php/s/nA5KedEQZBJx7mB).
