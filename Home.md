@@ -29,4 +29,4 @@ Pitkästä aikaa päätin ommella itselleni t-paidan, ja tällä kertaa valitsin
 
 After a long break, I decided to sew a t-shirt for myself again, this time with a two-colored design. This project brought fresh inspiration and joy to my sewing!
 
-Joten klikkaa [tästä](https://github.com/Avaruushirvi/Public-DIY/wiki/T%E2%80%90Paita---T%E2%80%90Shirt) nähdäksesi vuoden 2024 syksyn aloitus projektini. / So, click [here](https://github.com/Avaruushirvi/Public-DIY/wiki/T%E2%80%90Paita---T%E2%80%90Shirt) to see this new sewing project.
+Joten klikkaa [tästä](https://github.com/Avaruushirvi/Public-DIY/wiki/T%E2%80%90Paita-%E2%80%90-T%E2%80%90Shirt) nähdäksesi vuoden 2024 syksyn aloitus projektini. / So, click [here](https://github.com/Avaruushirvi/Public-DIY/wiki/T%E2%80%90Paita-%E2%80%90-T%E2%80%90Shirt) to see this new sewing project.
