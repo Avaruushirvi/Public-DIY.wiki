@@ -44,4 +44,4 @@ https://www.extremtextil.de/en/neoprene-jersey-both-sides-3mm-red-anthracite.htm
 Reunojen teippaus / edge taping (musta/black):<br>
 https://www.extremtextil.de/en/melco-tape-t-5000-seamtape-for-neoprene-25mm.html
 <br>
-[Muutamia kuvia / some photos.](https://spacemoose.net/Cloud/index.php/s/ABMajCamjb5bGZ6)
+[Muutamia kuvia / some photos.](https://www.spacemoose.net/Cloud/index.php/s/s7meG3LYFgzZBAe)
