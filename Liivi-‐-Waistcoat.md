@@ -7,7 +7,7 @@ This interplay of colors seamlessly extends to both pockets and edge trims, craf
 The pictures also contain a few *oops* shots.<br>
 <br>
 Linkkiä kuviin ja videoihin / Link to photos and videos.
-[Snips-Snaps](https://www.spacemoose.net/Cloud/index.php/s/4tgpEp3jgW4fpdJ)<br>
+[Snips-Snaps](https://www.spacemoose.net/Cloud/index.php/s/AjQQXMBPk3EYWCp)<br>
 
 Ja tähän loppuun materiaalit / And finally, here are the materials:<br>
 Pinnasta toinen puoli mustaa ja toinen puoli antrasiittia / The one side black and the other side anthracite<br>
