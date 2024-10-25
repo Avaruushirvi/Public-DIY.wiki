@@ -15,4 +15,4 @@ To maintain Your own cutting board beauty and durability, don't forget to regula
 <br>
 Linkki muutamiin kuviin ja videoihin / Here is link to few photos and videos.
 <be>
-[Snips&snaps](https://www.spacemoose.net/Cloud/index.php/s/s27xxaHgaJXJsKk)
+[Snips&snaps](https://www.spacemoose.net/Cloud/index.php/s/EYc9yMzSSbYPz6r)
