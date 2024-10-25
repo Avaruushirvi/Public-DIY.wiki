@@ -6,4 +6,4 @@ Materiaalit<br>
 Venyvä jersey tyyppinen kangas / stretch jersey kind fabric.<br>
 https://www.extremtextil.de/en/p-stretch-jersey-wicking-thin-high-stretch-mm.html
 
-[Kuvat / pictures](https://www.spacemoose.net/Cloud/index.php/s/oMsfrGqdWtHccz8)
+[Kuvat / pictures](https://www.spacemoose.net/Cloud/index.php/s/NFry9spe6GQg8EB)
