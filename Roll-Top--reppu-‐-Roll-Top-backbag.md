@@ -1,0 +1,5 @@
+Sain tänään valmiiksi uuden "Roll top" -tyyppisen repuni. Tämä malli tarjoaa joustavuutta tilankäytössä ja on helppo sulkea rullaamalla yläosan alas. Käytin laadukkaita materiaaleja kestävyyden ja säänkestävyyden varmistamiseksi. Kokoaminen vaati huomattavasti enemmän käsityöosaamista (koska materiaalin jäykkyys käsittelyssä/ompelussa ja liukkaus paininjalan alla), mitä osasin odottaa aloittaessani tämän työni, mutta lopputulos on tyydyttävä, sekä kestävä ja monikäyttöinen.
+<br><br>
+Today, I finished making my new "Roll top" backpack. This design offers flexibility in storage and is easy to close by rolling down the top. I used high-quality materials to ensure durability and weather resistance. Assembling it required significantly more crafting skills than I anticipated (due to the material's stiffness during handling/sewing and its slipperiness under the presser foot), but the result is satisfying, as well as durable and versatile.
+
+Lisään kuvia/kaavat myöhemmin / I add photos/patteens later.
