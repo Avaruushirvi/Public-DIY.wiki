@@ -4,6 +4,12 @@ Atm I have only few public projects, and you can find my Jazz bass [here](https:
 
 ***
 
+Itse tehty [Roll top](https://github.com/Avaruushirvi/Public-DIY/wiki/Roll-Top--reppu-%E2%80%90-Roll-Top-backbag) -reppu on joustava ja kestävä valinta arkeen. Yläosan rullattava sulku pitää sisällön suojassa, ja ohjeet ovat muokattavissa omien tarpeidesi mukaan.
+
+This DIY [Roll top](https://github.com/Avaruushirvi/Public-DIY/wiki/Roll-Top--reppu-%E2%80%90-Roll-Top-backbag) backpack is a flexible and durable choice for everyday use. The roll-top closure keeps contents protected, and the instructions can be customized to fit your needs.
+
+***
+
 And [here](https://github.com/Avaruushirvi/Public-DIY/wiki/DIY-Shell-jacket-for-winter) is located my diy shell jacket for winter (to my size ofc).
 
 ***
@@ -12,7 +18,7 @@ And [here](https://github.com/Avaruushirvi/Public-DIY/wiki/DIY-Shell-jacket-for-
 
 ***
 
-My latest woodworking project can be seen [here](https://github.com/Avaruushirvi/Public-DIY/wiki/Leikkuulauta-%E2%80%90-Cutting-board), there can be found few photos and videos behind link to my nextcloud folder.<br>
+Here is one of my woodworking project can be seen [here](https://github.com/Avaruushirvi/Public-DIY/wiki/Leikkuulauta-%E2%80%90-Cutting-board), there can be found few photos and videos behind link to my nextcloud folder.<br>
 And here is my latest sewing project, two color [waistcoat](https://github.com/Avaruushirvi/Public-DIY/wiki/Liivi-%E2%80%90-Waistcoat).
 
 ***
