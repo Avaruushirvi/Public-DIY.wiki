@@ -1,4 +1,9 @@
 Welcome to my DIY page...<br>
+
+Tulossa: tekninen, kylmään säähän suunniteltu takki, jossa yhdistyvät joustavat ja kestävät materiaalit sekä Climashield Apex -lämmöneriste. Projekti etenee kerros kerrokselta! [Klikkaa tästä!](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-(Kesken)-%E2%80%90-Winter-Coat-Project-(In-Progress))
+
+Coming soon: a technical cold-weather jacket combining durable, stretchable fabrics with Climashield Apex insulation. This project is progressing layer by layer! [Click here!](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-(Kesken)-%E2%80%90-Winter-Coat-Project-(In-Progress))
+
 <br>
 Atm I have only few public projects, and you can find my Jazz bass [here](https://github.com/Avaruushirvi/Public-DIY/wiki/JazzBass-project-2018).
 
