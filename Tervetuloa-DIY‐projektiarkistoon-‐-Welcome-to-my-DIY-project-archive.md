@@ -1,0 +1,42 @@
+🧥 Jatkuu syksyllä: Tekninen kylmään säähän suunniteltu takki, jossa yhdistyvät joustavat ja kestävät materiaalit sekä Climashield Apex -lämmöneriste. Projekti etenee kerros kerrokselta! [Klikkaa tästä!](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project)
+
+🎸 [Jazz-basso](https://github.com/Avaruushirvi/Public-DIY/wiki/JazzBass-project-2018): Itse rakennettu soitin, jossa yhdistyvät tarkkuus ja käsityö.
+
+🎒 [Roll top -reppu](https://github.com/Avaruushirvi/Public-DIY/wiki/Roll-Top--reppu-%E2%80%90-Roll-Top-backbag): Joustava ja kestävä valinta arkeen. Yläosan rullattava sulku pitää sisällön suojassa, ja ohjeet ovat muokattavissa omien tarpeidesi mukaan.
+
+🩳 [Ulkoiluhousut](https://github.com/Avaruushirvi/Public-DIY/wiki/DIY-Outdoor-pants): Räätälöidyt ulkoiluhousut omaan käyttööni, suunniteltu kestämään vaihtelevia sääolosuhteita ja kovaa käyttöä.
+
+🦺 [Liivi](https://github.com/Avaruushirvi/Public-DIY/wiki/Liivi-%E2%80%90-Waistcoat): Tämä kaksivärinen liivi osoittautui yllättävän haastavaksi valmistaa, mutta lopputulos palkitsi vaivannäön!
+
+👞 [Nahkakengät](https://github.com/Avaruushirvi/Public-DIY/wiki/K%C3%A4%C3%A4nt%C3%B6keng%C3%A4t-%E2%80%90-Turn-shoes): Käsintehdyt nahkakengät, joissa yhdistyvät perinteiset tekniikat ja moderni suunnittelu.
+
+🪑 [Eteisen kaappi](https://github.com/Avaruushirvi/Public-DIY/wiki/Eteisen-monitoimikaappi-%E2%80%90-Multipurpose-cabinet-for-hallway): Vihdoin valmis! Tämä kaappi syntyi tarpeesta saada lisää säilytystilaa, mutta samalla siitä tuli tyylikäs osa sisustusta.
+
+👕 [Kaksivärinen t-paita](https://github.com/Avaruushirvi/Public-DIY/wiki/T%E2%80%90Paita-%E2%80%90-T%E2%80%90Shirt): Pitkästä aikaa päätin ommella itselleni t-paidan, ja tällä kertaa valitsin kaksivärisen designin. Tämä projekti toi uutta inspiraatiota ja iloa ompeluun!
+
+🪵 [Leikkuulauta](https://github.com/Avaruushirvi/Public-DIY/wiki/Leikkuulauta-%E2%80%90-Cutting-board): Itse tehty puinen leikkuulauta, jonka pinnan viimeistely vie ajatukset perinteiseen puusepäntyöhön. Tämä projekti toi iloa niin valmistusprosessiin kuin sen lopputulokseen.
+
+🧥 [Monikäyttötakki](https://github.com/Avaruushirvi/Public-DIY/wiki/DIY-Shell-jacket-for-winter): Miltä kuulostaa monikäyttöinen takki? Entä jos se olisi keltainen, monikerroslaminaattikankaasta ja teipatuilla saumoilla varustettu? Täydellinen niin sateisiin kuin aurinkoisiinkin päiviin – ja ihan joka säähän!
+
+---
+
+
+🧥 Continues autumn: A technical cold-weather jacket combining durable, stretchable fabrics with Climashield Apex insulation. This project is progressing layer by layer! [Click here!](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project)
+
+🎸 [Jazz-basso](https://github.com/Avaruushirvi/Public-DIY/wiki/JazzBass-project-2018): A self-built instrument that combines precision and craftsmanship.
+
+🎒 [Roll top backpack](https://github.com/Avaruushirvi/Public-DIY/wiki/Roll-Top--reppu-%E2%80%90-Roll-Top-backbag): A flexible and durable choice for everyday use. The roll-top closure keeps contents protected, and the instructions can be customized to fit your needs.
+
+🩳 [Outdoor pants](https://github.com/Avaruushirvi/Public-DIY/wiki/DIY-Outdoor-pants): Custom-made outdoor pants tailored for my use, designed to withstand tough conditions and changing weather.
+
+🦺 [Waistcoat](https://github.com/Avaruushirvi/Public-DIY/wiki/Liivi-%E2%80%90-Waistcoat): This two-tone waistcoat turned out to be surprisingly tricky to make, but the final result was worth the effort!
+
+👞 [Leather shoes](https://github.com/Avaruushirvi/Public-DIY/wiki/K%C3%A4%C3%A4nt%C3%B6keng%C3%A4t-%E2%80%90-Turn-shoes): Handmade leather shoes combining traditional techniques with modern design.
+
+🪑 [Hallway cabinet](https://github.com/Avaruushirvi/Public-DIY/wiki/Eteisen-monitoimikaappi-%E2%80%90-Multipurpose-cabinet-for-hallway): Finally completed! This cabinet was born out of a need for extra storage, but it also became a stylish part of the interior.
+
+👕 [Two-tone t-shirt](https://github.com/Avaruushirvi/Public-DIY/wiki/T%E2%80%90Paita-%E2%80%90-T%E2%80%90Shirt): After a long break, I decided to sew a t-shirt for myself again, this time with a two-colored design. This project brought fresh inspiration and joy to my sewing!
+
+🪵 [Cutting board](https://github.com/Avaruushirvi/Public-DIY/wiki/Leikkuulauta-%E2%80%90-Cutting-board): A handmade wooden cutting board with a finished surface that brings traditional woodworking into focus. This project was enjoyable both in the crafting process and the end result.
+
+🧥 [Monikäyttötakki](https://github.com/Avaruushirvi/Public-DIY/wiki/DIY-Shell-jacket-for-winter): How about a versatile jacket? What if it was bright yellow, made of multi-layer laminated fabric with taped seams? Perfect for both rainy and sunny days – and any weather really!
