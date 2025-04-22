@@ -2,7 +2,7 @@ Tämä talvitakki on suunniteltu kestämään kylmiä olosuhteita, tarjoten sama
 
 This winter coat is designed for cold conditions, ensuring both comfort and durability. The project is well underway, with the outer fabric and structure nearly complete. Final decisions, such as finishing the cuffs and hem, will be made in the fall.  
 
-..... [Joitain kuvia - Some photos](https://www.spacemoose.net/Cloud/index.php/s/6ZJ3NBpQWzzpAJK) .....
+[Joitain kuvia - Some photos](https://www.spacemoose.net/Cloud/index.php/s/6ZJ3NBpQWzzpAJK)
 
 **Käytetyt materiaalit / Materials Used:**  
 - **Päällikangas (etu-, taka- ja kyljet) / Outer fabric (front, back, and sides):**  
