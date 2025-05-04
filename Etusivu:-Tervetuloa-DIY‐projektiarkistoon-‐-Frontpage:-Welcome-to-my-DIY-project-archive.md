@@ -1,6 +1,6 @@
 🧥 Jatkuu syksyllä: Tekninen kylmään säähän suunniteltu takki, jossa yhdistyvät joustavat ja kestävät materiaalit sekä Climashield Apex -lämmöneriste. Projekti etenee kerros kerrokselta! [Klikkaa tästä!](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project)
 
-🎸 [Jazz-basso](https://github.com/Avaruushirvi/Public-DIY/wiki/JazzBass-project-2018): Itse rakennettu soitin, jossa yhdistyvät tarkkuus ja käsityö.
+🪵 [Pirttipöytäprojekti](https://github.com/Avaruushirvi/Public-DIY/wiki/Pirttip%C3%B6yt%C3%A4-%E2%80%90-Farmhouse-Table): Perinteinen mäntypöytä nopeasti ja perinteitä mukaillen.
 
 🎒 [Roll top -reppu](https://github.com/Avaruushirvi/Public-DIY/wiki/Roll-Top--reppu-%E2%80%90-Roll-Top-backbag): Joustava ja kestävä valinta arkeen. Yläosan rullattava sulku pitää sisällön suojassa, ja ohjeet ovat muokattavissa omien tarpeidesi mukaan.
 
@@ -18,12 +18,14 @@
 
 🧥 [Monikäyttötakki](https://github.com/Avaruushirvi/Public-DIY/wiki/DIY-Shell-jacket-for-winter): Miltä kuulostaa monikäyttöinen takki? Entä jos se olisi keltainen, monikerroslaminaattikankaasta ja teipatuilla saumoilla varustettu? Täydellinen niin sateisiin kuin aurinkoisiinkin päiviin – ja ihan joka säähän!
 
+🎸 [Jazz-basso](https://github.com/Avaruushirvi/Public-DIY/wiki/JazzBass-project-2018): Itse rakennettu soitin, jossa yhdistyvät tarkkuus ja käsityö.
+
 ---
 
 
 🧥 Continues autumn: A technical cold-weather jacket combining durable, stretchable fabrics with Climashield Apex insulation. This project is progressing layer by layer! [Click here!](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project)
 
-🎸 [Jazz-basso](https://github.com/Avaruushirvi/Public-DIY/wiki/JazzBass-project-2018): A self-built instrument that combines precision and craftsmanship.
+🪵 [Farmhouse Table Project](https://github.com/Avaruushirvi/Public-DIY/wiki/Pirttip%C3%B6yt%C3%A4-%E2%80%90-Farmhouse-Table): Traditional Pine Table with a Quick Turnaround.
 
 🎒 [Roll top backpack](https://github.com/Avaruushirvi/Public-DIY/wiki/Roll-Top--reppu-%E2%80%90-Roll-Top-backbag): A flexible and durable choice for everyday use. The roll-top closure keeps contents protected, and the instructions can be customized to fit your needs.
 
@@ -40,3 +42,5 @@
 🪵 [Cutting board](https://github.com/Avaruushirvi/Public-DIY/wiki/Leikkuulauta-%E2%80%90-Cutting-board): A handmade wooden cutting board with a finished surface that brings traditional woodworking into focus. This project was enjoyable both in the crafting process and the end result.
 
 🧥 [Monikäyttötakki](https://github.com/Avaruushirvi/Public-DIY/wiki/DIY-Shell-jacket-for-winter): How about a versatile jacket? What if it was bright yellow, made of multi-layer laminated fabric with taped seams? Perfect for both rainy and sunny days – and any weather really!
+
+🎸 [Jazz-basso](https://github.com/Avaruushirvi/Public-DIY/wiki/JazzBass-project-2018): A self-built instrument that combines precision and craftsmanship.
