@@ -43,7 +43,7 @@
 
 🪵 [Cutting board](https://github.com/Avaruushirvi/Public-DIY/wiki/Leikkuulauta-%E2%80%90-Cutting-board): A handmade wooden cutting board with a finished surface that brings traditional woodworking into focus. This project was enjoyable both in the crafting process and the end result.
 
-🦺 [Leather Work Apron](https://www.spacemoose.net/Cloud/index.php/s/rXSAHoAAc2S47iX): This handmade leather work apron combines durable materials with craftsmanship. All seams are hand-stitched, the chest pocket is patterned.
+🦺 [Leather Work Apron](https://github.com/Avaruushirvi/Public-DIY/wiki/Nahkainen-ty%C3%B6essu-%E2%80%90-Leather-Work-Apron): This handmade leather work apron combines durable materials with craftsmanship. All seams are hand-stitched, the chest pocket is patterned.
 
 🧥 [Multi-purpose jacket](https://github.com/Avaruushirvi/Public-DIY/wiki/DIY-Shell-jacket-for-winter): How about a versatile jacket? What if it was bright yellow, made of multi-layer laminated fabric with taped seams? Perfect for both rainy and sunny days – and any weather really!
 
