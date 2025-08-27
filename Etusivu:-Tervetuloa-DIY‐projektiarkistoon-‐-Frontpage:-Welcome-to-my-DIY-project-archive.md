@@ -16,6 +16,8 @@
 
 🪵 [Leikkuulauta](https://github.com/Avaruushirvi/Public-DIY/wiki/Leikkuulauta-%E2%80%90-Cutting-board): Itse tehty puinen leikkuulauta, jonka pinnan viimeistely vie ajatukset perinteiseen puusepäntyöhön. Tämä projekti toi iloa niin valmistusprosessiin kuin sen lopputulokseen.
 
+🦺 [Nahkainen työessu](https://github.com/Avaruushirvi/Public-DIY/wiki/Nahkainen-ty%C3%B6essu-%E2%80%90-Leather-Work-Apron): Tämä itse tehty nahkainen työessu yhdistää kestävät materiaalit ja käsityötaidon. Kaikki saumat on ommeltu käsin, ja rinnuksiin tuleva tasku on kuvioitu.
+
 🧥 [Monikäyttötakki](https://github.com/Avaruushirvi/Public-DIY/wiki/DIY-Shell-jacket-for-winter): Miltä kuulostaa monikäyttöinen takki? Entä jos se olisi keltainen, monikerroslaminaattikankaasta ja teipatuilla saumoilla varustettu? Täydellinen niin sateisiin kuin aurinkoisiinkin päiviin – ja ihan joka säähän!
 
 🎸 [Jazz-basso](https://github.com/Avaruushirvi/Public-DIY/wiki/JazzBass-project-2018): Itse rakennettu soitin, jossa yhdistyvät tarkkuus ja käsityö.
@@ -41,6 +43,8 @@
 
 🪵 [Cutting board](https://github.com/Avaruushirvi/Public-DIY/wiki/Leikkuulauta-%E2%80%90-Cutting-board): A handmade wooden cutting board with a finished surface that brings traditional woodworking into focus. This project was enjoyable both in the crafting process and the end result.
 
-🧥 [Monikäyttötakki](https://github.com/Avaruushirvi/Public-DIY/wiki/DIY-Shell-jacket-for-winter): How about a versatile jacket? What if it was bright yellow, made of multi-layer laminated fabric with taped seams? Perfect for both rainy and sunny days – and any weather really!
+🦺 [Leather Work Apron](https://www.spacemoose.net/Cloud/index.php/s/rXSAHoAAc2S47iX): This handmade leather work apron combines durable materials with craftsmanship. All seams are hand-stitched, the chest pocket is patterned.
+
+🧥 [Multi-purpose jacket](https://github.com/Avaruushirvi/Public-DIY/wiki/DIY-Shell-jacket-for-winter): How about a versatile jacket? What if it was bright yellow, made of multi-layer laminated fabric with taped seams? Perfect for both rainy and sunny days – and any weather really!
 
 🎸 [Jazz-basso](https://github.com/Avaruushirvi/Public-DIY/wiki/JazzBass-project-2018): A self-built instrument that combines precision and craftsmanship.
