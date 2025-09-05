@@ -1,5 +1,7 @@
 🧥 Jatkuu syksyllä: Tekninen kylmään säähän suunniteltu takki, jossa yhdistyvät joustavat ja kestävät materiaalit sekä Climashield Apex -lämmöneriste. Projekti etenee kerros kerrokselta! [Klikkaa tästä!](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project)
 
+🛏️ [Sängyn runko](https://github.com/Avaruushirvi/Public-DIY/wiki/Ty%C3%B6nalla:-S%C3%A4ngyn-runko-ja-s%C3%A4lepohja-%E2%80%90-Working-on:-Bed-frame-and-slatted-base): Mäntylankusta syntyi 200 × 120 cm sänky sälepohjalla. Epoksi suojaa patjan koskettamia pintoja ja päätyä, muu runko viimeisteltiin Briwaxilla.
+
 🪵 [Pirttipöytäprojekti](https://github.com/Avaruushirvi/Public-DIY/wiki/Pirttip%C3%B6yt%C3%A4-%E2%80%90-Farmhouse-Table): Perinteinen mäntypöytä nopeasti ja perinteitä mukaillen.
 
 🎒 [Roll top -reppu](https://github.com/Avaruushirvi/Public-DIY/wiki/Roll-Top--reppu-%E2%80%90-Roll-Top-backbag): Joustava ja kestävä valinta arkeen. Yläosan rullattava sulku pitää sisällön suojassa, ja ohjeet ovat muokattavissa omien tarpeidesi mukaan.
@@ -26,6 +28,8 @@
 
 
 🧥 Continues autumn: A technical cold-weather jacket combining durable, stretchable fabrics with Climashield Apex insulation. This project is progressing layer by layer! [Click here!](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project)
+
+🛏️ [Bed frame](https://github.com/Avaruushirvi/Public-DIY/wiki/Ty%C3%B6nalla:-S%C3%A4ngyn-runko-ja-s%C3%A4lepohja-%E2%80%90-Working-on:-Bed-frame-and-slatted-base): A 200 × 120 cm bed with a slatted base built from pine. Epoxy protects all mattress-contact areas and the headboard, while the rest was finished with Briwax. The large headboard hides a lighting option – a PMMA sheet and tinted epoxy with swirls give it a unique touch.
 
 🪵 [Farmhouse Table Project](https://github.com/Avaruushirvi/Public-DIY/wiki/Pirttip%C3%B6yt%C3%A4-%E2%80%90-Farmhouse-Table): Traditional Pine Table with a Quick Turnaround.
 
