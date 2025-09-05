@@ -1,4 +1,6 @@
-🧥 Jatkuu syksyllä: Tekninen kylmään säähän suunniteltu takki, jossa yhdistyvät joustavat ja kestävät materiaalit sekä Climashield Apex -lämmöneriste. Projekti etenee kerros kerrokselta! [Klikkaa tästä!](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project)
+🧥 Työnalla: Tekninen kylmään säähän suunniteltu takki, jossa yhdistyvät joustavat ja kestävät materiaalit sekä Climashield Apex -lämmöneriste. Projekti etenee kerros kerrokselta! [Klikkaa tästä!](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project)
+
+🌳 Työnalla: [Tamminen yöpöytä](https://github.com/Avaruushirvi/Public-DIY/wiki/Ty%C3%B6n-alla:-Tamminen-y%C3%B6p%C3%B6yt%C3%A4-%E2%80%90-In-progress:-Oak-nightstand): Leijuva yöpöytä, joka painaa enemmän kuin keskiverto lipasto.
 
 🛏️ [Sängyn runko](https://github.com/Avaruushirvi/Public-DIY/wiki/Ty%C3%B6nalla:-S%C3%A4ngyn-runko-ja-s%C3%A4lepohja-%E2%80%90-Working-on:-Bed-frame-and-slatted-base): Mäntylankusta syntyi 200 × 120 cm sänky sälepohjalla. Epoksi suojaa patjan koskettamia pintoja ja päätyä, muu runko viimeisteltiin Briwaxilla.
 
@@ -27,7 +29,9 @@
 ---
 
 
-🧥 Continues autumn: A technical cold-weather jacket combining durable, stretchable fabrics with Climashield Apex insulation. This project is progressing layer by layer! [Click here!](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project)
+🧥 Un progress: A technical cold-weather jacket combining durable, stretchable fabrics with Climashield Apex insulation. This project is progressing layer by layer! [Click here!](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project)
+
+🌳 In progress: [Oak nightstand](https://github.com/Avaruushirvi/Public-DIY/wiki/Ty%C3%B6n-alla:-Tamminen-y%C3%B6p%C3%B6yt%C3%A4-%E2%80%90-In-progress:-Oak-nightstand): A “floating” nightstand that weighs more than your average dresser.
 
 🛏️ [Bed frame](https://github.com/Avaruushirvi/Public-DIY/wiki/Ty%C3%B6nalla:-S%C3%A4ngyn-runko-ja-s%C3%A4lepohja-%E2%80%90-Working-on:-Bed-frame-and-slatted-base): A 200 × 120 cm bed with a slatted base built from pine. Epoxy protects all mattress-contact areas and the headboard, while the rest was finished with Briwax. The large headboard hides a lighting option – a PMMA sheet and tinted epoxy with swirls give it a unique touch.
 
