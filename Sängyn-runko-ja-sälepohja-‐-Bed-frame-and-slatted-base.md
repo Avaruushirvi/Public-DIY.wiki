@@ -10,4 +10,4 @@ I built a 200 × 120 cm bed frame and slatted base from pine planks. All joints 
 The mattress-contact surfaces, the upper frame area beneath the mattress, and the headboard were coated with epoxy, while the rest of the frame was finished with Briwax Natural Wax.
 The large headboard also includes an option for lighting: I created a hollow space between the headboard planks using a PMMA sheet, and tinted the casting epoxy with a pale translucent color. During the gelling stage, I shaped swirl-like patterns into the epoxy with a stick – the result is durable and showcases the natural tone of the wood.
 
-[Kuvia ja videoita / Pictures and videos](https://www.spacemoose.net/Cloud/index.php/s/J7N8eaLbD9ToaPD)
+[Kuvia ja videoita / Pictures and videos](https://www.spacemoose.net/Cloud/index.php/s/pnn85RcScQAbPKm)
