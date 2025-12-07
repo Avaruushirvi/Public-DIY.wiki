@@ -1,4 +1,4 @@
-🧥 Tekninen kylmään säähän suunniteltu takki, jossa yhdistyvät joustavat ja kestävät materiaalit sekä Climashield Apex -lämmöneriste. Projekti etenee kerros kerrokselta! [Klikkaa tästä!](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project)
+🧥 [Tekninen kylmään sään takki](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project): Vanutakki, jossa yhdistyvät joustavat ja kestävät materiaalit sekä Climashield Apex -lämmöneriste.
 
 🌳 [Tamminen yöpöytä](https://github.com/Avaruushirvi/Public-DIY/wiki/Ty%C3%B6n-alla:-Tamminen-y%C3%B6p%C3%B6yt%C3%A4-%E2%80%90-In-progress:-Oak-nightstand): Leijuva yöpöytä, joka painaa enemmän kuin keskiverto lipasto.
 
@@ -30,8 +30,7 @@
 
 ---
 
-
-🧥 A technical cold-weather jacket combining durable, stretchable fabrics with Climashield Apex insulation. This project is progressing layer by layer! [Click here!](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project)
+🧥 [Technical cold-weather jacket](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project): An insulated jacket combining flexible and durable materials with Climashield Apex insulation.
 
 🌳 [Oak nightstand](https://github.com/Avaruushirvi/Public-DIY/wiki/Ty%C3%B6n-alla:-Tamminen-y%C3%B6p%C3%B6yt%C3%A4-%E2%80%90-In-progress:-Oak-nightstand): A “floating” nightstand that weighs more than your average dresser.
 
