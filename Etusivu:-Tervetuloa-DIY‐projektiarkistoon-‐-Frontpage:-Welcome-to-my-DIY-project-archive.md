@@ -61,5 +61,8 @@
 🎸 [Jazz-basso](https://github.com/Avaruushirvi/Public-DIY/wiki/JazzBass-project-2018): A self-built instrument that combines precision and craftsmanship.
 
 
+***
+
+
 <img width="800" height="800" alt="Kansalaisopisto - Kurssipaikat jossa olen ollut.
 Community College - My past course locations." src="https://github.com/user-attachments/assets/f3b3f64f-0026-4889-8f37-728efe998561" />
