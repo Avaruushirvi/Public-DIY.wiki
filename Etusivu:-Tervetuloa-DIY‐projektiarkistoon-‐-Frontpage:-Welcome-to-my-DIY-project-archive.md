@@ -59,3 +59,7 @@
 🧥 [Multi-purpose jacket](https://github.com/Avaruushirvi/Public-DIY/wiki/DIY-Shell-jacket-for-winter): How about a versatile jacket? What if it was bright yellow, made of multi-layer laminated fabric with taped seams? Perfect for both rainy and sunny days – and any weather really!
 
 🎸 [Jazz-basso](https://github.com/Avaruushirvi/Public-DIY/wiki/JazzBass-project-2018): A self-built instrument that combines precision and craftsmanship.
+
+
+<img width="800" height="800" alt="Kansalaisopisto - Kurssipaikat jossa olen ollut.
+Community College - My past course locations." src="https://github.com/user-attachments/assets/f3b3f64f-0026-4889-8f37-728efe998561" />
