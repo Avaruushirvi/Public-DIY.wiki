@@ -1,6 +1,6 @@
-🧥 Työnalla: Tekninen kylmään säähän suunniteltu takki, jossa yhdistyvät joustavat ja kestävät materiaalit sekä Climashield Apex -lämmöneriste. Projekti etenee kerros kerrokselta! [Klikkaa tästä!](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project)
+🧥 Tekninen kylmään säähän suunniteltu takki, jossa yhdistyvät joustavat ja kestävät materiaalit sekä Climashield Apex -lämmöneriste. Projekti etenee kerros kerrokselta! [Klikkaa tästä!](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project)
 
-🌳 Työnalla: [Tamminen yöpöytä](https://github.com/Avaruushirvi/Public-DIY/wiki/Ty%C3%B6n-alla:-Tamminen-y%C3%B6p%C3%B6yt%C3%A4-%E2%80%90-In-progress:-Oak-nightstand): Leijuva yöpöytä, joka painaa enemmän kuin keskiverto lipasto.
+🌳 [Tamminen yöpöytä](https://github.com/Avaruushirvi/Public-DIY/wiki/Ty%C3%B6n-alla:-Tamminen-y%C3%B6p%C3%B6yt%C3%A4-%E2%80%90-In-progress:-Oak-nightstand): Leijuva yöpöytä, joka painaa enemmän kuin keskiverto lipasto.
 
 🪡 [Työntömitan suojakotelo](https://github.com/Avaruushirvi/Public-DIY/wiki/Ty%C3%B6nt%C3%B6mitan-suojakotelon-%E2%80%90-Protective-case-for-caliber): Nahkakasta käsin ompelemalla tehty, jossa selkäpuolen nappikiinnityksellä, liimattu ennen ompelua ja suojattu öljy-vahaseoksella.
 
@@ -31,9 +31,9 @@
 ---
 
 
-🧥 Un progress: A technical cold-weather jacket combining durable, stretchable fabrics with Climashield Apex insulation. This project is progressing layer by layer! [Click here!](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project)
+🧥 A technical cold-weather jacket combining durable, stretchable fabrics with Climashield Apex insulation. This project is progressing layer by layer! [Click here!](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project)
 
-🌳 In progress: [Oak nightstand](https://github.com/Avaruushirvi/Public-DIY/wiki/Ty%C3%B6n-alla:-Tamminen-y%C3%B6p%C3%B6yt%C3%A4-%E2%80%90-In-progress:-Oak-nightstand): A “floating” nightstand that weighs more than your average dresser.
+🌳 [Oak nightstand](https://github.com/Avaruushirvi/Public-DIY/wiki/Ty%C3%B6n-alla:-Tamminen-y%C3%B6p%C3%B6yt%C3%A4-%E2%80%90-In-progress:-Oak-nightstand): A “floating” nightstand that weighs more than your average dresser.
 
 🪡 [Caliper leather case](https://github.com/Avaruushirvi/Public-DIY/wiki/Ty%C3%B6nt%C3%B6mitan-suojakotelon-%E2%80%90-Protective-case-for-caliber): Handmade in leather with a shaped back strap for snap closure, glued before stitching and finished with an oil-wax mixture.
 
