@@ -1,3 +1,5 @@
+🟡 Käynnissä [Siniset Leijona-lappuhaalarit](https://github.com/Avaruushirvi/Public-DIY/wiki/Siniset-Leijona%E2%80%90lappuhaalarit-%E2%80%90-Blue-Leijona-Dungarees): Työvaate/vapaa-ajan lappuhaalarit omilla mitoilla ja kustomoidulla kaavoituksella.
+
 🧥 [Tekninen kylmään sään takki](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project): Vanutakki, jossa yhdistyvät joustavat ja kestävät materiaalit sekä Climashield Apex -lämmöneriste.
 
 🌳 [Tamminen yöpöytä](https://github.com/Avaruushirvi/Public-DIY/wiki/Ty%C3%B6n-alla:-Tamminen-y%C3%B6p%C3%B6yt%C3%A4-%E2%80%90-In-progress:-Oak-nightstand): Leijuva yöpöytä, joka painaa enemmän kuin keskiverto lipasto.
@@ -29,6 +31,8 @@
 🎸 [Jazz-basso](https://github.com/Avaruushirvi/Public-DIY/wiki/JazzBass-project-2018): Itse rakennettu soitin, jossa yhdistyvät tarkkuus ja käsityö.
 
 ---
+
+🟡 In Progress [Blue Leijona Dungarees](https://github.com/Avaruushirvi/Public-DIY/wiki/Siniset-Leijona%E2%80%90lappuhaalarit-%E2%80%90-Blue-Leijona-Dungarees): Workwear/casual dungarees with custom measurements and patternmaking.
 
 🧥 [Technical cold-weather jacket](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project): An insulated jacket combining flexible and durable materials with Climashield Apex insulation.
 
