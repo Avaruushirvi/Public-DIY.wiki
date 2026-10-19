@@ -2,6 +2,8 @@ Projektin pohjana toimivat perinteiset siniset Leijona-lappuhaalarit, jotka tuli
 
 Uusien haalareiden materiaaliksi tulee kivan oranssi puuvillakangas, jonka kuitusisältö ja kipinänsieto varmistettiin polttotetestillä yhdessä opettajan kanssa.
 
+Kuvia ihan sivun lopussa linkin takana...
+
 ### Tekniset yksityiskohdat
 * **Kangas:** Oranssi 100 % puuvilla (kipinänkestävä, polttotestattu)
 * **Tehostelanka / Huolittelu:** Normaali punainen lanka
@@ -37,3 +39,5 @@ The material for the new pair is a vibrant orange cotton fabric, verified for fi
 - [ ] Seam allowance locking and topstitching with a twin needle on a standard sewing machine (red thread)
 - [ ] Buckle, strap, and hardware installation
 - [ ] Final fitting and review
+
+[Kuvia / photos](https://www.spacemoose.net/Cloud/index.php/s/WGYqX3DWw2cFby2)
