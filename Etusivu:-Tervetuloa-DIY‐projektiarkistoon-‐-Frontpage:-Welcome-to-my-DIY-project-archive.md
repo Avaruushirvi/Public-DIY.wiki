@@ -1,5 +1,7 @@
 🟡 Käynnissä [Siniset Leijona-lappuhaalarit](https://github.com/Avaruushirvi/Public-DIY/wiki/Siniset-Leijona%E2%80%90lappuhaalarit-%E2%80%90-Blue-Leijona-Dungarees): Työvaate/vapaa-ajan lappuhaalarit omilla mitoilla ja kustomoidulla kaavoituksella.
 
+🪵 [Päätypuinen tamminen leikkuulauta (katajapäädyillä & omenapuupropuilla)](https://github.com/Avaruushirvi/Public-DIY/wiki/P%C3%A4%C3%A4typuinen-tamminen-leikkuulauta-(katajap%C3%A4%C3%A4dyill%C3%A4-&-omenapuupropuilla)-%E2%80%90-End%E2%80%90Grain-Oak-Cutting-Board-(Juniper-Ends-&-Applewood-Plugs)): Kansalaisopiston puutyökurssilla tehty jämäkkä päätypuinen leikkuulauta tammesta.
+
 🧥 [Tekninen kylmään sään takki](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project): Vanutakki, jossa yhdistyvät joustavat ja kestävät materiaalit sekä Climashield Apex -lämmöneriste.
 
 🌳 [Tamminen yöpöytä](https://github.com/Avaruushirvi/Public-DIY/wiki/Ty%C3%B6n-alla:-Tamminen-y%C3%B6p%C3%B6yt%C3%A4-%E2%80%90-In-progress:-Oak-nightstand): Leijuva yöpöytä, joka painaa enemmän kuin keskiverto lipasto.
@@ -33,6 +35,8 @@
 ---
 
 🟡 In Progress [Blue Leijona Dungarees](https://github.com/Avaruushirvi/Public-DIY/wiki/Siniset-Leijona%E2%80%90lappuhaalarit-%E2%80%90-Blue-Leijona-Dungarees): Workwear/casual dungarees with custom measurements and patternmaking.
+
+🪵 [End-Grain Oak Cutting Board (Juniper Ends & Applewood Plugs)](https://github.com/Avaruushirvi/Public-DIY/wiki/P%C3%A4%C3%A4typuinen-tamminen-leikkuulauta-(katajap%C3%A4%C3%A4dyill%C3%A4-&-omenapuupropuilla)-%E2%80%90-End%E2%80%90Grain-Oak-Cutting-Board-(Juniper-Ends-&-Applewood-Plugs)): A sturdy end-grain oak cutting board built during an adult education (kansalaisopisto) woodworking course.
 
 🧥 [Technical cold-weather jacket](https://github.com/Avaruushirvi/Public-DIY/wiki/Talvitakkiprojekti-%E2%80%90-Winter-Coat-Project): An insulated jacket combining flexible and durable materials with Climashield Apex insulation.
 
