@@ -1,7 +1,7 @@
 Kansalaisopiston puutyökurssilla tehty jämäkkä päätypuinen leikkuulauta tammesta. Päätyihin on liimattu katajaiset listat ja rungon kahden isohkon oksankohdan tilalle on upotettu omenapuusta tehdyt korjausproput.
 Kuvassa lauta lepää koneen pöydällä viimeistelyvaiheessa.
 
-Kuvia / videoita - Photos / videos: 
+Kuvia / videoita - Photos / videos [klikkaa tästä / click here](https://spacemoose.net/Cloud/index.php/s/423XSN93pSYNC5N)
 
 ## Materiaalit ja rakenne
 * **Runko:** Päätypuinen tammi
